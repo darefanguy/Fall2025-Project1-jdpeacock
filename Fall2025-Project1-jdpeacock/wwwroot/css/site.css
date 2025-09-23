@@ -21,6 +21,7 @@ html {
 body {
   margin-bottom: 60px;
   text-align: center;
+  color: firebrick;
 }
 
 .form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
@@ -32,9 +33,26 @@ body {
   text-align: start;
 }
 
+#Title{
+  font-size: 64px;
+}
+
 #CoverArt{
   width: 360px;
   height: 449px;
-  border-radius: 50%;
+  border-radius: 10%;
   object-fit: cover;
+}
+
+#Rating{
+  font-size: 32px;
+}
+
+#imdb{
+  font-size: 24px;
+}
+
+#Actors{
+  display: inline-block;
+  font-size: 24px;
 }
