@@ -1,5 +1,6 @@
 html {
   font-size: 14px;
+  background-color: lightblue;
 }
 
 @media (min-width: 768px) {
@@ -19,6 +20,7 @@ html {
 
 body {
   margin-bottom: 60px;
+  text-align: center;
 }
 
 .form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
@@ -28,4 +30,11 @@ body {
 
 .form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
   text-align: start;
+}
+
+#CoverArt{
+  width: 360px;
+  height: 449px;
+  border-radius: 50%;
+  object-fit: cover;
 }
